@@ -9,11 +9,19 @@ XR Nodes and Rigs are exposing player inputs into a scene, and are not suitable 
 
 ```mermaid
 flowchart LR
-    A["XR Rig"]
-    B["Avatar<br>(authority)"]
-    C["Avatar<br>(copy)"]
+    subgraph local [Local]
+        A["XR Rig"]
+        B["Avatar<br>(authority)"]
+    end
+    subgraph remote [Remote]
+        direction TB
+        C["Avatar<br>(copy)"]
+        D["Avatar<br>(copy)"]
+    end
 
-    A -- Input --> B -- Sync --> C
+    A -- Input --> B
+    B -- Sync --> C
+    B -- Sync --> D
 ```
 
 ## XR Rig
