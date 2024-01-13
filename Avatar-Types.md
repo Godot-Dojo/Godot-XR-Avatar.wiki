@@ -14,8 +14,11 @@ classDiagram
   class AvatarHumanoidBase {
   - player height
   - pelvis height
-  - hand meshes
   - drive spine()
+  }
+
+  class AvatarHumanoidLocalHands {
+  - hand meshes
   }
 
   class AvatarHumanoidXRHandBase {
@@ -24,12 +27,13 @@ classDiagram
   }
 
   AvatarBase <|-- AvatarHumanoidBase
+  AvatarHumanoidBase <|-- AvatarHumanoidLocalHands 
   AvatarHumanoidBase <|-- AvatarHumanoidXRHandBase 
   AvatarBase <|-- DragonHead
   AvatarBase <|-- WheeledRobot
-  AvatarHumanoidBase <|-- BasicMale
-  AvatarHumanoidBase <|-- BasicFemale
-  AvatarHumanoidBase <|-- Sophia
+  AvatarHumanoidLocalHands <|-- BasicMale
+  AvatarHumanoidLocalHands <|-- BasicFemale
+  AvatarHumanoidLocalHands <|-- Sophia
   AvatarHumanoidXRHandBase <|-- RiggedAvatarOpenXR
   AvatarHumanoidXRHandBase <|-- RiggedAvatarHumanoid
 ```
