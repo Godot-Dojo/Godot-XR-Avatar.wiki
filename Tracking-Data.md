@@ -1,7 +1,7 @@
 The following shows the type of tracking data available in different situations:
 
-| Tracker/Pose | Oculus PC | Oculus PC + SteamVR | Quest Hand Tracking |
-| :---- | ---- | ---- | ---- |
+| Tracker / Pose | Oculus PC | Oculus PC + SteamVR | Quest Hand Tracking |
+| :---- | :---: | :---: | :---: |
 | head / default | Yes | Yes | Yes |
 | left_hand / default | Yes | Yes | Yes |
 | left_hand / aim | Yes | Yes | Yes |
