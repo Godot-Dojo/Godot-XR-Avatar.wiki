@@ -5,12 +5,15 @@ This Wiki contains technical and user information on the Godot XR Avatar addon.
 Once the project gets more stable this information will probably be migrated to a
 Github Pages site/.
 
-# Introduction
+# Project Goals
 
-The Godot-XR-Avatar project is intended to provide avatar support for Godot XR applications.
-
-While Godot-XR-Avatar will integrate well with [Godot-XR-Tools](https://github.com/GodotVR/godot-xr-tools),
-it is still usable from a basic Godot XR Rig.
+The Godot-XR-Avatar project is intended to provide avatar support for Godot XR
+applications. The following types of avatars are planned for support:
+- Basic toon-like avatars with fixed hands
+- Basic toon-like avatars with local-animated hands
+- Godot [SkeletonProfileHumanoid](https://docs.godotengine.org/en/stable/classes/class_skeletonprofilehumanoid.html) rigged avatars with animated hands (future)
+- Integration with basic [Godot XR](https://docs.godotengine.org/en/stable/tutorials/xr/setting_up_xr.html#setting-up-the-xr-scene) rigs
+- Simple out-of-the-box integration with [Godot-XR-Tools](https://github.com/GodotVR/godot-xr-tools)
 
 # Installation
 
